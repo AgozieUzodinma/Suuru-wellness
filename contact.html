@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en-NG">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Suuru Wellness (demo)</title>
+  <meta name="description" content="Sample enquiry form, WhatsApp placeholder, opening hours and map area for Suuru, a fictional wellness studio in Ibadan. Demo by Em &amp; A Studios.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#1d4a35">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Suuru Wellness (demo concept)">
+  <meta property="og:locale" content="en_NG">
+  <meta property="og:title" content="Contact | Suuru Wellness (demo)">
+  <meta property="og:description" content="Sample enquiry form, WhatsApp placeholder, opening hours and map area for Suuru, a fictional wellness studio in Ibadan. Demo by Em &amp; A Studios.">
+  <meta property="og:image" content="og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="demo">Demo concept by Em &amp; A Studios — not a live health service</p>
+<header class="bar">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Suuru Wellness home">Suuru</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="faqs.html">FAQs</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+      <a class="btn btn-ink" href="contact.html#enquiry">Make an enquiry</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="opener">
+  <div class="wrap two">
+    <h1>Say hello</h1>
+    <p class="lead">A few lines is plenty. Tell us what you’d like and how you prefer to be contacted.</p>
+  </div>
+</section>
+<section style="padding:0 var(--gutter) var(--band)" id="enquiry">
+  <div class="wrap contact">
+    <form data-demo>
+      <h2 class="full">Your enquiry</h2>
+      <div><label for="en-name">Your name</label><input id="en-name" name="name" autocomplete="name" required></div>
+      <div><label for="en-phone">Phone or WhatsApp <span>(optional)</span></label><input id="en-phone" name="phone" type="tel" autocomplete="tel" placeholder="+234"></div>
+      <div class="full"><label for="en-email">Email address</label><input id="en-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
+      <div class="full"><label for="en-service">What are you interested in?</label><select id="en-service" name="service"><option value="unsure">I’m not sure yet</option><option value="talking">Talking sessions</option><option value="food">Food coaching</option><option value="movement">Gentle movement</option><option value="breath">Breath and rest</option></select></div>
+      <fieldset class="full"><legend>How should we reply?</legend><div class="pick">
+        <label for="en-r1"><input type="radio" id="en-r1" name="reply" value="email" checked>Email</label>
+        <label for="en-r2"><input type="radio" id="en-r2" name="reply" value="whatsapp">WhatsApp</label>
+        <label for="en-r3"><input type="radio" id="en-r3" name="reply" value="phone">Phone call</label>
+      </div></fieldset>
+      <div class="full"><label for="en-message">Your message</label><textarea id="en-message" name="message" required placeholder="For example: I’d like to join a gentle class after work"></textarea></div>
+      <div class="full"><button class="btn btn-ink" type="submit">Send enquiry</button><p class="done" role="status"></p><p class="note">Demo form. Nothing is sent or saved. On a real site, leave out medical details until you’ve spoken to someone.</p></div>
+    </form>
+    <div class="side">
+      <div class="wa" id="whatsapp">
+        <h2>Prefer WhatsApp?</h2>
+        <p>+234 800 000 0000 (placeholder number)</p>
+        <button class="btn btn-ink" type="button" data-whatsapp>Chat on WhatsApp</button>
+      </div>
+      <dl>
+        <div><dt>Email</dt><dd>hello@suuru.example (placeholder)</dd></div>
+        <div><dt>Studio</dt><dd>Street address, Ibadan, Oyo State (placeholder)</dd></div>
+        <div><dt>In an emergency</dt><dd>Don’t use this form. In Nigeria, call 112 or go to the nearest hospital.</dd></div>
+      </dl>
+      <img src="room-chair.jpg" width="1200" height="1600" loading="lazy" alt="A pale buttoned armchair and a leafy plant on a stool beside a lace curtain" style="object-position:50% 62%">
+    </div>
+  </div>
+</section>
+<section class="band leaf">
+  <div class="wrap two mid">
+    <div class="stack"><h2>Opening hours</h2><p class="lead">Quietest on weekday mornings. Latest on Wednesdays.</p><p class="note">Sample opening hours for a fictional studio.</p></div>
+    <div><ul class="week">
+        <li><b>Monday</b><div class="day"><span class="open" style="--a:9;--b:18">9 am to 6 pm</span></div></li>
+        <li><b>Tuesday</b><div class="day"><span class="open" style="--a:9;--b:18">9 am to 6 pm</span></div></li>
+        <li><b>Wednesday</b><div class="day"><span class="open" style="--a:11;--b:20">11 am to 8 pm</span></div></li>
+        <li><b>Thursday</b><div class="day"><span class="open" style="--a:9;--b:18">9 am to 6 pm</span></div></li>
+        <li><b>Friday</b><div class="day"><span class="open" style="--a:9;--b:17">9 am to 5 pm</span></div></li>
+        <li><b>Saturday</b><div class="day"><span class="open" style="--a:9;--b:14">9 am to 2 pm</span></div></li>
+        <li><b>Sunday</b><div class="day"><span class="shut">Closed</span></div></li>
+      </ul></div>
+  </div>
+</section>
+<section class="band paper">
+  <div class="wrap map stack">
+    <h2>Finding the studio</h2>
+    <svg viewBox="0 0 1280 460" role="img" aria-label="Illustrated map placeholder with a pin marking a made-up studio"><rect width="1280" height="460" fill="#d6e0cb"/><path d="M-20 330C180 250 300 420 520 350S860 210 1300 300V480H-20z" fill="#c3d5b8"/><path d="M840-20c-40 110 60 150 40 250s-90 140-60 260" fill="none" stroke="#a9cbd0" stroke-width="46"/><g fill="none" stroke="#f8faf4" stroke-linecap="round"><path d="M-20 170C240 130 420 250 660 215s400-120 660-70" stroke-width="30"/><path d="M300-20c30 150-30 300 20 500M1080-20c-20 170 50 320 10 500M600-20c-10 90 40 160 50 235s-40 160-20 265" stroke-width="18"/><path d="M-20 390c200-60 420 20 660-20s420-40 660 10M330 70c100 20 180-10 275 5" stroke-width="12"/></g><g fill="#bccbb0"><rect x="370" y="105" width="86" height="60" rx="10"/><rect x="484" y="112" width="70" height="70" rx="10"/><rect x="120" y="210" width="120" height="64" rx="10"/><rect x="700" y="80" width="70" height="80" rx="10"/><rect x="930" y="215" width="96" height="70" rx="10"/><rect x="420" y="268" width="130" height="58" rx="10"/><rect x="1140" y="180" width="80" height="90" rx="10"/><rect x="90" y="50" width="130" height="58" rx="10"/></g><ellipse cx="650" cy="214" rx="26" ry="8" fill="#1d4a35" opacity=".25"/><path d="M650 212c-34-44-52-66-52-94a52 52 0 0 1 104 0c0 28-18 50-52 94z" fill="#1d4a35"/><circle cx="650" cy="118" r="19" fill="#f8faf4"/></svg>
+    <p class="note">Map placeholder. This is an illustration of a made-up location, not real streets. Replace it with an embedded map of the real address.</p>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="row">
+      <a class="logo" href="index.html" aria-label="Suuru Wellness home">Suuru</a>
+      <nav aria-label="Footer">
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="faqs.html">FAQs</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html#whatsapp">WhatsApp (placeholder)</a>
+      </nav>
+    </div>
+    <p class="fine">Demo concept by Em &amp; A Studios. Suuru Wellness is fictional. It has no real practitioners and isn’t accepting clients. The services, prices, team, testimonial, hours and contact details are samples, and the photos are stock images. Nothing here is medical advice.</p>
+  </div>
+</footer>
+</body>
+</html>
